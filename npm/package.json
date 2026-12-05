@@ -1,6 +1,6 @@
 {
   "name": "@promovaweb/inboundfy",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Inbound marketing framework with AI skills: CLI, TUI and MCP stdio server to install the framework and manage the archive, channels and editorial calendar.",
   "license": "AGPL-3.0-only",
   "author": "Promovaweb",

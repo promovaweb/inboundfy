@@ -6,6 +6,8 @@ mesma.
 
 ## [Unreleased]
 
+## [1.0.1](https://github.com/promovaweb/inboundfy/compare/v1.0.0...v1.0.1) (2026-12-05)
+
 - Liga cada skill de `skills/` em `.agents/skills/` e `.claude/skills/` por links relativos, para que o repositório tenha as skills no Claude Code, no Codex e no Antigravity (`agy`). Mantém as skills do Termfy em `.agents/skills/`, com link em `.claude/skills/`.
 - A skill `inboundfy-iniciar` chama "a skill `inboundfy`" em vez de `$inboundfy`.
 - Põe entre aspas a `description` das skills `inboundfy-estrategia` e `inboundfy-setup`, que tinham `: ` no texto e quebravam o YAML do frontmatter.

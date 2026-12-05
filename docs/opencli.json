@@ -3,7 +3,7 @@
   "opencli": "0.1",
   "info": {
     "title": "Inboundfy",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "summary": "Inbound marketing framework with AI skills: CLI, TUI and MCP stdio server to install the framework and manage the archive, channels and editorial calendar.",
     "description": "Inbound marketing framework with AI skills: CLI, TUI and MCP stdio server to install the framework and manage the archive, channels and editorial calendar. Without arguments it opens the TUI; \"inboundfy mcp\" starts the MCP server over stdio; any other command runs as a CLI with text or --json output.",
     "contact": {
