@@ -1965,7 +1965,7 @@
     {
       "id": "inboundfy-iniciar",
       "grupo": "entrada",
-      "descricao": "Encaminha o pedido original, sem alterar nada, para a orquestradora $inboundfy, sem repetir entrevista nem criar arquivos. Use quando um atalho antigo, um script ou uma instrução anterior chamar $inboundfy-iniciar ou pedir para iniciar o Inboundfy.",
+      "descricao": "Encaminha o pedido original, sem alterar nada, para a skill orquestradora inboundfy, sem repetir entrevista nem criar arquivos. Use quando um atalho antigo, um script ou uma instrução anterior chamar inboundfy-iniciar ou pedir para iniciar o Inboundfy.",
       "skill": "skills/inboundfy-iniciar/SKILL.md",
       "referencia": "skills/inboundfy-iniciar/REFERENCIA.md",
       "interface": "skills/inboundfy-iniciar/agents/openai.yaml",

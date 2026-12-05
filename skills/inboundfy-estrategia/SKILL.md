@@ -1,6 +1,6 @@
 ---
 name: inboundfy-estrategia
-description: Define a estratégia de uma campanha ou período: kickoff com objetivo e KPI, pesquisa de mercado, pilares e mapa de temas por etapa de compra, fases, mix de canais e calendário com reaproveitamento do acervo. Use quando a pessoa falar em campanha nova, plano de marketing, estratégia de conteúdo, pilares, mix de canais, trimestre ou lançamento.
+description: "Define a estratégia de uma campanha ou período: kickoff com objetivo e KPI, pesquisa de mercado, pilares e mapa de temas por etapa de compra, fases, mix de canais e calendário com reaproveitamento do acervo. Use quando a pessoa falar em campanha nova, plano de marketing, estratégia de conteúdo, pilares, mix de canais, trimestre ou lançamento."
 ---
 
 # Estratégia de inbound marketing

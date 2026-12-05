@@ -1,6 +1,6 @@
 ---
 name: inboundfy-setup
-description: Conduz a entrevista inicial e grava as configurações do projeto: empresa, canais, personas, voz, pipeline, áreas de trabalho, integrações e variáveis de ambiente. Use quando a pessoa disser instalar, configurar, começar do zero, setup, doctor com erro, ativar canal ou área, ou ligar uma ferramenta como Google Analytics, CRM ou ClickUp.
+description: "Conduz a entrevista inicial e grava as configurações do projeto: empresa, canais, personas, voz, pipeline, áreas de trabalho, integrações e variáveis de ambiente. Use quando a pessoa disser instalar, configurar, começar do zero, setup, doctor com erro, ativar canal ou área, ou ligar uma ferramenta como Google Analytics, CRM ou ClickUp."
 ---
 
 # Configurar o Inboundfy

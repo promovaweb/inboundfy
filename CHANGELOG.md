@@ -4,6 +4,12 @@ As mudanças relevantes do Inboundfy são registradas neste arquivo. A versão d
 framework, do binário, do pacote npm, da tag Git e da GitHub Release é sempre a
 mesma.
 
+## [Unreleased]
+
+- Liga cada skill de `skills/` em `.agents/skills/` e `.claude/skills/` por links relativos, para que o repositório tenha as skills no Claude Code, no Codex e no Antigravity (`agy`). Mantém as skills do Termfy em `.agents/skills/`, com link em `.claude/skills/`.
+- A skill `inboundfy-iniciar` chama "a skill `inboundfy`" em vez de `$inboundfy`.
+- Põe entre aspas a `description` das skills `inboundfy-estrategia` e `inboundfy-setup`, que tinham `: ` no texto e quebravam o YAML do frontmatter.
+
 ## [1.0.0](https://github.com/promovaweb/inboundfy/compare/v0.8.3...v1.0.0) (2026-11-23)
 
 O Inboundfy passa a ser um binário [Termfy](https://github.com/promovaweb/termfy):

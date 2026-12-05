@@ -88,7 +88,7 @@ describe("validação de assets", () => {
     }
   });
 
-  test("$inboundfy é a entrada principal e iniciar só encaminha", async () => {
+  test("a skill inboundfy é a entrada principal e iniciar só encaminha", async () => {
     const principal = await readFile(
       join(RAIZ, "skills", "inboundfy", "SKILL.md"),
       "utf8",
@@ -111,7 +111,7 @@ describe("validação de assets", () => {
     expect(principal).toContain("operação isolada");
     expect(alias).toContain("compatibilidade");
     expect(alias).toContain("pedido original");
-    expect(alias).toContain("`$inboundfy`");
+    expect(alias).toContain("skill `inboundfy`");
     expect(alias).toContain("nenhuma gravação local");
   });
 

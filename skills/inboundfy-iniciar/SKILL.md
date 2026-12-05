@@ -1,14 +1,14 @@
 ---
 name: inboundfy-iniciar
-description: Encaminha o pedido original, sem alterar nada, para a orquestradora $inboundfy, sem repetir entrevista nem criar arquivos. Use quando um atalho antigo, um script ou uma instrução anterior chamar $inboundfy-iniciar ou pedir para iniciar o Inboundfy.
+description: Encaminha o pedido original, sem alterar nada, para a skill orquestradora inboundfy, sem repetir entrevista nem criar arquivos. Use quando um atalho antigo, um script ou uma instrução anterior chamar inboundfy-iniciar ou pedir para iniciar o Inboundfy.
 ---
 
 # Iniciar o Inboundfy
 
 Esta skill existe por compatibilidade com instruções e atalhos anteriores.
-Encaminhe imediatamente o pedido original para `$inboundfy`, sem repetir
+Encaminhe imediatamente o pedido original para a skill `inboundfy`, sem repetir
 entrevista, criar artefatos ou iniciar um fluxo paralelo. Para novos pedidos,
-`$inboundfy` é a única entrada recomendada.
+a skill `inboundfy` é a única entrada recomendada.
 
 ## Arquitetura de execução
 
@@ -27,12 +27,12 @@ artefato. O grupo desta skill é **entrada**.
 ## Contexto exigido
 
 Leia apenas [REFERENCIA.md](REFERENCIA.md) para encaminhar a solicitação. A
-skill `$inboundfy` carrega o contexto e as fontes do projeto.
+skill `inboundfy` carrega o contexto e as fontes do projeto.
 
 ## Encaminhamento
 
 Passe a solicitação recebida, sem reformular nem retirar contexto, para
-`$inboundfy`. A skill principal confere o projeto e escolhe o fluxo. Não grave
+a skill `inboundfy`. A skill principal confere o projeto e escolhe o fluxo. Não grave
 arquivos nem atualize estados por meio deste alias.
 
 ## Entrada esperada
@@ -41,18 +41,18 @@ Pedido original recebido por um atalho ou uma instrução anterior.
 
 ## Fluxo
 
-1. Passe o pedido sem alterações para `$inboundfy`.
+1. Passe o pedido sem alterações para a skill `inboundfy`.
 2. Encerre esta execução sem iniciar outra skill além da orquestradora.
 
 ## Saída
 
-Encaminhamento do pedido original para `$inboundfy`; nenhuma gravação local.
+Encaminhamento do pedido original para a skill `inboundfy`; nenhuma gravação local.
 
 ## Validação
 
 - O pedido original foi preservado.
 - Este alias não criou arquivos nem alterou estados.
-- A próxima skill é `$inboundfy`.
+- A próxima skill é a skill `inboundfy`.
 
 ## Responsabilidade do grupo
 
@@ -69,5 +69,5 @@ Antes do handoff, confirme os campos próprios deste grupo:
 
 ## Idempotência
 
-Uma nova chamada encaminha o mesmo pedido para `$inboundfy`; preserve o ID e o
+Uma nova chamada encaminha o mesmo pedido para a skill `inboundfy`; preserve o ID e o
 estado já registrados.
