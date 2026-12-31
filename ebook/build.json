@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "version": "1.0.1",
-  "edition": "v1.0.1",
-  "generated_at": "2026-12-05T12:45:02Z",
-  "source_sha256": "422f04701137e73a598f8cf13d346dce5a450e11786fce79b16077b3b0f4ccc4",
+  "version": "1.0.2",
+  "edition": "v1.0.2",
+  "generated_at": "2026-12-31T20:26:41Z",
+  "source_sha256": "82b3c5e2614e26e5a1f1c7d2b7fe4b0bbb2800b2e7e93ea59c1f03a692d83126",
   "sources": [
     ".ebook/build-ebook.mjs",
     ".ebook/epub.css",
@@ -150,12 +150,12 @@
   },
   "artifacts": {
     "pdf": {
-      "file": "Inboundfy-Guia-do-Usuario-v1.0.1.pdf",
-      "sha256": "f1f608c0fabf914fd1e32ce29bcd83885034676a3e8440f3fcccbe03f992e418"
+      "file": "Inboundfy-Guia-do-Usuario-v1.0.2.pdf",
+      "sha256": "e760d561e761e427ac0a56ef6b9e8fa09d13bde570e3beaf35e0933b2c4f3e4c"
     },
     "epub": {
-      "file": "Inboundfy-Guia-do-Usuario-v1.0.1.epub",
-      "sha256": "96c470f926263155e63184e7dab6130d9bd3530bae16340f61e29670068db399"
+      "file": "Inboundfy-Guia-do-Usuario-v1.0.2.epub",
+      "sha256": "949a2afe82b4ae7fa36ab0fdf818a8f942aac7da8cde14464c6bae4d86c5f2a9"
     }
   }
 }
